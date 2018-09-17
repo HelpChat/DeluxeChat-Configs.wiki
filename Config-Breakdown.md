@@ -1,4 +1,4 @@
-# DeluxeChat version 1.13.1 config file
+```# DeluxeChat version 1.13.1 config file
 # Created by extended_clip
 
 check_updates: true **True/False to check for updates. (Recommended True)**
@@ -57,3 +57,4 @@ formats:
     prefix_click_command: /ranks **Autofills if you click the prefix**
     name_click_command: '/msg %player_name% ' **Autofills if you click the name**
     suffix_click_command: '' **Autofills if you click the suffix**
+```
