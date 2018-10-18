@@ -4,7 +4,7 @@ Here's a small guide on how to install it.
 # Spigot
 Before installing the plugin on spigot, make sure to have the latest DeluxeChat and PlaceholderAPI!  
 Simply put PlaceholderAPI and DeluxeChat into the `plugins` folder of your server and (re)start it, to generate the files.  
-The folders and files should generate normally and you can go to the config.yml and start [[configuring|Configuration]] it.
+The folders and files should generate normally and you can go to the config.yml and start configuring it.
 
 # BungeeCord
 The bungeecord-installation is a bit more tricky since it needs a few extra-steps and also a bit more preparation.  
