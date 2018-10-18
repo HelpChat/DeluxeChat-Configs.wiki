@@ -1,3 +1,4 @@
+# Chatformat doesn't show
 Reasons for this can be:
 - The user/group doesn't have the permission `chatformat.<formatname>`  
 This can be fixed, by giving the right permission to the user/group
